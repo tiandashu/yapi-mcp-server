@@ -13,6 +13,16 @@
 - **API 请求代码生成**: 自动生成 Axios 或 Fetch 风格的 API 请求函数
 - **智能缓存机制**: 自动缓存 YApi 数据 30 分钟，减少网络请求
 
+## 特别说明（强烈推荐！！！）
+
+> 推荐使用最新的[yapi-cli](https://github.com/tiandashu/yapi-cli), 相比当前项目支持了以下功能：
+
+- 支持 cli
+- 支持 mcp
+- 支持 skill
+- 支持多 yapi 项目和多 yapi 空间，配置更方便
+- 改用 yapiopenapi 接口获取，减少上下文占用，更省 token了
+
 ## ✨ 快速开始
 
 ### 1. cursor 中安装 yapi-mcp-server
